@@ -1,4 +1,4 @@
-## API Refrence
+## API Reference
 
 ### Get Product Details by Title
 
